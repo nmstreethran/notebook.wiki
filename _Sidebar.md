@@ -1,5 +1,5 @@
 
-[Coding (general, best practices)](../wiki/coding-notes) \
+[General](../wiki/coding-notes) \
 [Document conversion](../wiki/doc-conversion-notes) \
 [Git](../wiki/git-notes) \
 [LaTeX](../wiki/latex-notes) \
