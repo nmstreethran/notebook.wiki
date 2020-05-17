@@ -10,4 +10,4 @@
 [System](../wiki/system-notes.md) \
 [Visual Studio Code](../wiki/vscode-notes.md) \
 [Web browsing](../wiki/browser-notes.md) \
-[Web development](../wiki/webdev-notes.md) \
+[Web development](../wiki/webdev-notes.md)
