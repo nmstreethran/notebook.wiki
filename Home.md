@@ -8,7 +8,7 @@ Welcome to my notebook!
 
 [Visual Studio Code](https://code.visualstudio.com/) / [VSCodium](https://vscodium.com/)
 
-Settings and extensions used can be found in [vscode-settings](vscode-settings/).
+Settings and extensions used can be found in the vscode-settings folder.
 
 ## License and credits
 
