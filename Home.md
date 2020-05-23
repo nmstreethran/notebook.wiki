@@ -1,6 +1,7 @@
 # notebook
 
 [![Build Status](https://travis-ci.org/nmstreethran/notebook.svg?branch=master)](https://travis-ci.org/nmstreethran/notebook)
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue?labelColor=darkslategray)](https://creativecommons.org/licenses/by-sa/4.0/)
 
 Welcome to my notebook!
 
