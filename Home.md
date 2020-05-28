@@ -1,7 +1,6 @@
 # notebook
 
-[![Build Status](https://travis-ci.org/nmstreethran/notebook.svg?branch=master)](https://travis-ci.org/nmstreethran/notebook)
-[![Action: links](https://github.com/nmstreethran/notebook/workflows/links/badge.svg)](https://github.com/nmstreethran/notebook/actions?query=workflow%3A%22links%22)
+[![Action: links](https://github.com/nmstreethran/notebook/workflows/links/badge.svg)](https://github.com/nmstreethran/notebook/actions?query=workflow%3Alinks)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue?labelColor=darkslategray)](https://creativecommons.org/licenses/by-sa/4.0/)
 
 Welcome to my notebook!
