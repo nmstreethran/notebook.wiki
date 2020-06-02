@@ -4,8 +4,8 @@
 [Git](../wiki/git-notes) \
 [LaTeX](../wiki/latex-notes) \
 [Markdown](../wiki/markdown-notes) \
-[Package management](../wiki/package-management-notes) \
 [Python](../wiki/python-notes) \
+[Python package management](../wiki/package-management-notes) \
 [Shell scripting](../wiki/shellscript-notes) \
 [System](../wiki/system-notes) \
 [Visual Studio Code](../wiki/vscode-notes) \
