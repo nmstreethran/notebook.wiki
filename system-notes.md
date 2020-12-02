@@ -42,7 +42,7 @@
 
 ## [Turn on or off secure boot](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/disabling-secure-boot)
 
-Open the PC BIOS menu. You can often access this menu by pressing a key during the boot up sequence, such as F1, F2, F12, or Esc.
+Open the PC BIOS menu. You can often access this menu by pressing a key during the boot up sequence, such as `F1`, `F2`, `F12`, or `Esc`.
 
 Or, from Windows: go to **Settings charm** > **Change PC settings** > **Update and Recovery** > **Recovery** > **Advanced Startup: Restart now**. When the PC reboots, go to **Troubleshoot** > **Advanced Options: UEFI Firmware Settings**.
 
@@ -178,7 +178,7 @@ If it's completely frozen, REISUB it (safer than rebooting)
 >
 > REISUB is BUSIER backwards, as in "The System is **busier** than it should be", if you need to remember it. Or mnemonically - **R**eboot; **E**ven; **I**f; **S**ystem; **U**tterly; **B**roken.
 >
-> **NOTE:** There exists less radical way than rebooting the whole system. If `SysReq` key works, you can kill processes one-by-one using `Alt`+`SysReq`+`F`. Kernel will kill the mostly «expensive» process each time. If you want to kill all processes for one console, you can issue `Alt`+`SysReq`+`K`.
+> **NOTE:** There exists less radical way than rebooting the whole system. If `SysReq` key works, you can kill processes one-by-one using `Alt`+`SysReq`+`F`. Kernel will kill the most[sic] «expensive» process each time. If you want to kill all processes for one console, you can issue `Alt`+`SysReq`+`K`.
 
 ### [Changing the default display manager](https://askubuntu.com/a/58024/714808)
 
@@ -371,7 +371,7 @@ sudo locale-gen "en_GB.UTF-8"
 sudo dpkg-reconfigure locales
 ```
 
-<https://draculaservers.com/tutorials/setting-locale-failed-ubuntu/>
+Source: <https://draculaservers.com/tutorials/setting-locale-failed-ubuntu/>
 
 Alternatively, when installing Ubuntu, select a region which has the desired locale (e.g., United Kingdom for `en_GB.UTF-8`), and change the timezone manually once the installation is complete.
 
@@ -416,7 +416,7 @@ See <https://technastic.com/samsung-download-recovery-mode/>.
 
 Install Android SDK tools via [Android Studio](https://developer.android.com/studio).
 
-#### Finding the list of devices attached via USB using Android SDK tools
+#### Finding the list of devices attached via USB
 
 - Enable USB debugging on the device
 - Connect device to computer using USB cable
