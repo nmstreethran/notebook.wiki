@@ -221,25 +221,25 @@ Buttons' colours can be changed in `_sass/minimal-mistakes/_buttons.scss`, under
 
 Check files in local repository:
 
-```bash
+```sh
 ls
 ```
 
 Installing gems added to gemfile:
 
-```bash
+```sh
 bundle install
 ```
 
 Running Jekyll site locally:
 
-```bash
+```sh
 bundle exec jekyll serve
 ```
 
 Updating the site:
 
-```bash
+```sh
 bundle update
 ```
 
@@ -253,26 +253,49 @@ gem 'tzinfo-data'
 
 Check Ruby version:
 
-```bash
+```sh
 ruby --version
 ```
 
 [Install Jekyll and Bundler (after installing Ruby and the PATH environment variable becomes effective)](https://jekyllrb.com/docs/installation/windows/):
 
-```ruby
+```sh
 gem install jekyll bundler
 ```
 
 [Check if Jekyll installed properly](https://jekyllrb.com/docs/installation/windows/):
 
-```bash
+```sh
 jekyll -v
 ```
 
 [Update Rubygems](https://github.com/jekyll/jekyll/issues/7463):
 
-```bash
+```sh
 gem update --system
+```
+
+Error while installing bundle with `eventmachine`:
+
+```txt
+An error occurred while installing eventmachine (1.2.7), and Bundler cannot continue.
+Make sure that `gem install eventmachine -v '1.2.7' --source 'https://rubygems.org/'` succeeds before
+bundling.
+```
+
+Outfile contained the following:
+
+```txt
+[...]
+package configuration for openssl is not found
+```
+
+A number of solutions were found but none worked. Ultimately, the following worked for me:
+
+```sh
+sudo apt-get install ruby-dev ruby-eventmachine libssl-dev
+sudo gem install eventmachine
+bundle install
 ```
 
 ### See also
