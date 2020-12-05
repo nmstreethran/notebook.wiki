@@ -251,37 +251,27 @@ gem 'tzinfo-data'
 
 ### System
 
-Check Ruby version:
+#### Check Ruby version
 
 ```sh
 ruby --version
 ```
 
-[Install Jekyll and Bundler (after installing Ruby and the PATH environment variable becomes effective)](https://jekyllrb.com/docs/installation/windows/):
-
-```sh
-gem install jekyll bundler
-```
-
-[Check if Jekyll installed properly](https://jekyllrb.com/docs/installation/windows/):
+#### [Check if Jekyll installed properly](https://jekyllrb.com/docs/installation/windows/)
 
 ```sh
 jekyll -v
 ```
 
-[Update Rubygems](https://github.com/jekyll/jekyll/issues/7463):
-
-```sh
-gem update --system
-```
-
-Error while installing bundle with `eventmachine`:
+#### Error while installing bundle with `eventmachine`
 
 ```txt
 An error occurred while installing eventmachine (1.2.7), and Bundler cannot continue.
 Make sure that `gem install eventmachine -v '1.2.7' --source 'https://rubygems.org/'` succeeds before
 bundling.
 ```
+
+There was an `extconf.rb` error.
 
 Outfile contained the following:
 
@@ -290,12 +280,21 @@ Outfile contained the following:
 package configuration for openssl is not found
 ```
 
-A number of solutions were found but none worked. Ultimately, the following worked for me:
+A number of solutions were found online but none worked. Ultimately, the following worked for me (based on the [solution for mysql gem installation error](https://www.heatware.net/ruby-rails/solved-installing-mysql-gem-extconf-rb-failed-error/)):
 
 ```sh
-sudo apt-get install ruby-dev ruby-eventmachine libssl-dev
-sudo gem install eventmachine
+sudo apt-get install ruby-full ruby-eventmachine
+sudo gem install bundler eventmachine
+# in the gemfile's path:
 bundle install
+```
+
+#### [Update Rubygems manually](https://github.com/jekyll/jekyll/issues/7463)
+
+[Don't use this if Ruby is installed using a package manager](https://github.com/rubygems/rubygems/issues/3831), as it will handle updates automatically.
+
+```sh
+gem update --system
 ```
 
 ### See also
