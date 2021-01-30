@@ -7,7 +7,11 @@
 [Python](../wiki/python-notes) \
 [Python package management](../wiki/package-management-notes) \
 [Shell scripting](../wiki/shellscript-notes) \
-[System](../wiki/system-notes) \
+[System](../wiki/system-notes)
+- [Windows](../wiki/system-notes#windows)
+- [Linux](../wiki/system-notes#linux)
+- [Android](../wiki/system-notes#android)
+
 [Visual Studio Code](../wiki/vscode-notes) \
 [Web browsing](../wiki/browser-notes) \
 [Web development](../wiki/webdev-notes)
