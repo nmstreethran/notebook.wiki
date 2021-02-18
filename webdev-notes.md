@@ -59,7 +59,7 @@ h2.space::after {
 
 ### Overflow
 
-[Prevent unbreakable strings from overflowing its line box (e.g., long URLs and words)](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow-wrap):
+[Prevent unbreakable strings from overflowing its line box (e.g. long URLs and words)](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow-wrap):
 
 ```css
 div {
@@ -194,7 +194,7 @@ img {
 
 ### [MIME type mismatch](https://stackoverflow.com/q/40728554/4573584)
 
-Could be caused by incorrect file path, e.g., missing leading slash.
+Could be caused by incorrect file path, e.g. missing leading slash.
 
 ```html
 <link rel="stylesheet" type="text/css" href="/_static/custom.css">
