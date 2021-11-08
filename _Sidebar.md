@@ -5,7 +5,7 @@
 [Markdown](../wiki/markdown-notes) \
 [Python](../wiki/python-notes) \
 [Python package management](../wiki/python-package-notes) \
-[Ruby package management](../wiki/ruby-notes) \
+[Ruby](../wiki/ruby-notes) \
 [Shell scripting](../wiki/shellscript-notes) \
 [System](../wiki/system-notes) / [Windows](../wiki/system-notes#windows) \
 [System](../wiki/system-notes) / [Linux](../wiki/system-notes#linux) \
