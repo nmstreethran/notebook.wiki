@@ -1,4 +1,5 @@
 [General](../wiki/general-notes) \
+[Database](../wiki/database-notes) \
 [Documentation](../wiki/doc-notes) \
 [Git](../wiki/git-notes) \
 [LaTeX](../wiki/latex-notes) \
