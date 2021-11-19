@@ -1,8 +1,8 @@
 - [XAMPP](#xampp)
 - [MySQL Workbench](#mysql-workbench)
-  - [org.freedesktop.secrets issue on KDE](#orgfreedesktopsecrets-issue-on-kde)
+  - [`org.freedesktop.secrets` issue on KDE](#orgfreedesktopsecrets-issue-on-kde)
   - [Server incompatibility issue](#server-incompatibility-issue)
-  - [SSL issues with MySQL Workbench](#ssl-issues-with-mysql-workbench)
+  - [SSL issues](#ssl-issues)
 - [MariaDB](#mariadb)
 
 ## XAMPP
@@ -69,7 +69,7 @@ To launch:
 
 <https://dev.mysql.com/doc/workbench/en/wb-launching-linux.html>
 
-### org.freedesktop.secrets issue on KDE
+### `org.freedesktop.secrets` issue on KDE
 
 Install `gnome-keyring`
 
@@ -83,7 +83,7 @@ Caused by the use of MariaDB instead of MySQL, which isn't officially supported 
 - <https://stackoverflow.com/q/35376109>
 - <https://unix.stackexchange.com/a/271985>
 
-### SSL issues with MySQL Workbench
+### SSL issues
 
 Downgrade to 8.0.26 (did not work on my end). On Manjaro:
 
