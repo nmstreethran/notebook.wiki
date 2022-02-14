@@ -130,6 +130,8 @@ known hosts.
 
 If you expect to receive this message from the host and it's the first time you're connecting to this server after installing SSH, then it's probably normal. If you answer `yes`, SSH will start recognising that this host is `bitbucket.org`.
 
+See also: <https://forum.manjaro.org/t/howto-use-kwallet-as-a-login-keychain-for-storing-ssh-key-passphrases-on-kde/7088>
+
 ## Branching
 
 `HEAD` points towards your current branch, which is also indicated by an asterisk (`*`).
