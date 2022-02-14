@@ -27,33 +27,22 @@ Check for existing SSH keys:
 ls -al ~/.ssh
 ```
 
-Generate a new key if none exist:
-
-**Using RSA:**
-
-```sh
-ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
-```
-
-**[Using ED25519 SSH keys (recommended over RSA)](https://docs.gitlab.com/ee/ssh/index.html):**
+Generate a new key **[using ED25519 SSH keys (recommended over RSA)](https://docs.gitlab.com/ee/ssh/index.html):**
 
 ```sh
 ssh-keygen -t ed25519 -C "your_email@example.com"
 ```
 
-Press `Enter` when prompted to "Enter a file in which to save the key". Then, type a secure passphrase.
+When prompted to "Enter a file in which to save the key", press `Enter` to use the default file name, or specify a custom file name. Then, type a secure passphrase.
 
 Start the ssh-agent and add your private key (if using non-default file path):
 
 ```sh
 eval "$(ssh-agent -s)"
-
-ssh-add ~/.ssh/id_rsa
-# or
 ssh-add ~/.ssh/id_ed25519
 ```
 
-Copy the SSH key to your clipboard (saved at `$HOME/.ssh/id_rsa` or `$HOME/.ssh/id_ed25519`). Go to 'SSH and GPG keys' in your GitHub account settings. Select 'New SSH key', add a descriptive label in the 'Title' field, and paste the SSH key in the 'Key' field.
+Copy the SSH public key to your clipboard (saved at `$HOME/.ssh/id_ed25519.pub`). Go to 'SSH and GPG keys' in your GitHub account settings. Select 'New SSH key', add a descriptive label in the 'Title' field, and paste the SSH key in the 'Key' field.
 
 List existing remote URLs for your local repository:
 
@@ -68,31 +57,51 @@ git remote set-url origin git@github.com:USERNAME/REPOSITORY.git
 git remote -v
 ```
 
-### SSH on Windows
+### Alternate SSH port
 
-On Windows, the default SSH key path is `$HOME\.ssh`. `$HOME` is usually `C:\Users\%USERNAME%`.
+To test if SSH connection over the HTTPS port (443) is possible:
 
-[Comment](https://github.com/Microsoft/vscode/issues/13680#issuecomment-414841885) by GitHub user **whatsyourgithub** to fix SSH issues on Windows:
+```sh
+ssh -T -p 443 git@ssh.github.com  # GitHub
+ssh -T -p 443 git@altssh.gitlab.com  # GitLab
+```
 
-> Make Git use the OpenSSH that comes with Windows instead of the one that comes with Git.
->
-> ```sh
-> git config --global core.sshCommand "C:/Windows/System32/OpenSSH/ssh.exe"
-> ```
->
-> Set the ssh-agent service (not the one that comes with git) to run automatically.
-> Open Task Manager, Services tab, click Open Services.
-> Find OpenSSH Authentication Agent, open properties, set Startup Type to Automatic, hit OK.
-> Also start the service or restart your computer.
->
-> Add your password protected key to the agent.
->
-> ```sh
-> ssh-add
-> ```
->
-> It should automatically pick up keys stored in `C:\Users\%USERNAME%\.ssh` which is where ssh-keygen creates them.
-> Enter your password(s) at the prompt.
+The following greetings should appear if successful:
+
+```text
+Hi username! You've successfully authenticated, but GitHub does not
+provide shell access.
+
+Welcome to GitLab, @username!
+```
+
+Create a file called `~/.ssh/config` and add the following configurations for GitLab:
+
+```text
+Host gitlab.com
+  Hostname altssh.gitlab.com
+  User git
+  Port 443
+  PreferredAuthentications publickey
+  IdentityFile ~/.ssh/id_ed25519
+
+Host github.com
+  Hostname ssh.github.com
+  User git
+  Port 443
+  PreferredAuthentications publickey
+  IdentityFile ~/.ssh/id_ed25519
+```
+
+Test if everything works (same greetings as above should appear):
+
+```sh
+ssh -T git@github.com  # GitHub
+ssh -T git@gitlab.com  # GitLab
+```
+
+- <https://about.gitlab.com/blog/2016/02/18/gitlab-dot-com-now-supports-an-alternate-git-plus-ssh-port/>
+- <https://docs.github.com/en/authentication/troubleshooting-ssh/using-ssh-over-the-https-port>
 
 ### [SSH askpass error](https://stackoverflow.com/a/52886041)
 
@@ -131,6 +140,32 @@ known hosts.
 If you expect to receive this message from the host and it's the first time you're connecting to this server after installing SSH, then it's probably normal. If you answer `yes`, SSH will start recognising that this host is `bitbucket.org`.
 
 See also: <https://forum.manjaro.org/t/howto-use-kwallet-as-a-login-keychain-for-storing-ssh-key-passphrases-on-kde/7088>
+
+### SSH on Windows
+
+On Windows, the default SSH key path is `$HOME\.ssh`. `$HOME` is usually `C:\Users\%USERNAME%`.
+
+[Comment](https://github.com/Microsoft/vscode/issues/13680#issuecomment-414841885) by GitHub user **whatsyourgithub** to fix SSH issues on Windows:
+
+> Make Git use the OpenSSH that comes with Windows instead of the one that comes with Git.
+>
+> ```sh
+> git config --global core.sshCommand "C:/Windows/System32/OpenSSH/ssh.exe"
+> ```
+>
+> Set the ssh-agent service (not the one that comes with git) to run automatically.
+> Open Task Manager, Services tab, click Open Services.
+> Find OpenSSH Authentication Agent, open properties, set Startup Type to Automatic, hit OK.
+> Also start the service or restart your computer.
+>
+> Add your password protected key to the agent.
+>
+> ```sh
+> ssh-add
+> ```
+>
+> It should automatically pick up keys stored in `C:\Users\%USERNAME%\.ssh` which is where ssh-keygen creates them.
+> Enter your password(s) at the prompt.
 
 ## Branching
 
