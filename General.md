@@ -121,6 +121,7 @@ To run a job at:
 Non-standard macros:
 
 Entry | Description | Equivalent to
+--- | ---- | --
 `@yearly` (or `@annually`) | Run once a year at midnight of 1 January | `0 0 1 1 *`
 `@monthly` | Run once a month at midnight of the first day of the month | `0 0 1 * *`
 `@weekly` | Run once a week at midnight on Sunday morning | `0 0 * * 0`
