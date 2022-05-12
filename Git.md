@@ -155,7 +155,7 @@ See also: <https://forum.manjaro.org/t/howto-use-kwallet-as-a-login-keychain-for
 
 ### SSH on Windows
 
-On Windows, the default SSH key path is `~\.ssh`. `$HOME` is usually `C:\Users\%USERNAME%`.
+On Windows, the default SSH key path is `$HOME\.ssh`. `$HOME` is usually `C:\Users\%USERNAME%`.
 
 [Comment](https://github.com/Microsoft/vscode/issues/13680#issuecomment-414841885) by GitHub user **whatsyourgithub** to fix SSH issues on Windows:
 
