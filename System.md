@@ -280,7 +280,7 @@ Use the `passwd` command
 
 ### Audio timeout with WirePlumber
 
-To prevent this timeout, copy the configuration file to the user configs. Then, edit the timeout value to zero: `["session.suspend-timeout-seconds"] = 0` (uncomment the line by removing the `--`, if necessary).
+To prevent this timeout, copy the configuration file to the user configs. Then, set the timeout value to zero: `["session.suspend-timeout-seconds"] = 0` (uncomment the line by removing the `--`, if necessary).
 
 ```sh
 mkdir -p ~/.config/wireplumber/main.lua.d/
