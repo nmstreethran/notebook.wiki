@@ -96,7 +96,7 @@ The Windows boot manager should now appear in the GRUB menu during startup.
 
 - <https://social.technet.microsoft.com/wiki/contents/articles/51782.fixing-corrupted-mbr-in-windows-10.aspx>
 - <https://wiki.archlinux.org/title/Dual_boot_with_Windows#Linux_before_Windows>
-- <https://learn.microsoft.com/en-us/windows/client-management/advanced-troubleshooting-boot-problems>
+- <https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/windows-boot-issues-troubleshooting>
 - <https://www.linux.org/docs/man1/os-prober.html>
 
 ## Custom DNS
