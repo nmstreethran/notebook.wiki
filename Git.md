@@ -82,14 +82,17 @@ ssh-add
 If using WSL or Ubuntu, add the following:
 
 ```sh
+eval $(ssh-agent)
 eval `keychain --eval`
+ssh-add
 ```
 
 Start the ssh-agent and add your private key:
 
 ```sh
 eval "$(ssh-agent -s)"
-ssh-add ~/.ssh/id_ed25519
+eval `keychain --eval`  # only if using WSL / Ubuntu
+ssh-add
 ```
 
 Copy the SSH public key to your clipboard (saved at `~/.ssh/id_ed25519.pub`) and add to GitHub/GitLab. The key can be used for authentication, signing, or both.
