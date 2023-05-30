@@ -481,6 +481,7 @@ Install an appropriate emoji font, such as `noto-fonts-emoji`.
                 --wid=$XSCREENSAVER_WINDOW                 \
                 path/to/video/clip.mp4                   \n\
   ```
+- Consider reviewing the [security concerns](https://man.archlinux.org/man/xscreensaver.1#SECURITY_CONCERNS)
 
 Links:
 
