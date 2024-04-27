@@ -45,6 +45,12 @@ sudo apt autoremove
 
 ## Configurations
 
+Configure disk mount options:
+
+In Disks, click on the desired partition and click the gear icon (additional partition options) and go to edit mount options.
+Set it to mount at system startup and identify as `dev/disk/by-label`.
+Append `uid=1000` to the mount options to [allow deleted files to be moved to trash](https://askubuntu.com/a/1093032).
+
 Configure mouse and touchpad:
 
 Go to Settings > Mouse & Touchpad.
@@ -63,6 +69,15 @@ cd /media/nithiya/Windows/Fonts
 cp arial*.ttf comic*.ttf georgia*.ttf segoeui*.ttf segui*.ttf symbol.ttf times*.ttf trebuc*.ttf webdings.ttf wingding.ttf ~/.local/share/fonts/
 fc-cache --force
 ```
+
+[Configure powerlines](https://askubuntu.com/q/283908):
+
+```sh
+sudo apt install powerline fonts-powerline
+```
+
+Add `. /usr/share/powerline/bindings/bash/powerline.sh` to `~/.bashrc`.
+Install a font that supports powerlines, e.g. Fira Code.
 
 [Delete unnecessary locales](https://askubuntu.com/a/1419010) and configure languages:
 
