@@ -58,7 +58,7 @@ Go to Settings > Power and set the Power Button Behaviour to Suspend.
 mkdir ~/.local/share/fonts
 # mount the Windows partition
 cd /media/nithiya/Windows/Fonts
-cp arial*.ttf comic*.ttf georgia*.ttf segoeui*.ttf segui*.ttf symbol.ttf times*.ttf trebuc*.ttf webdings.ttf wingding.ttf ~/.local/share/fonts/
+cp arial*.ttf georgia*.ttf segoeui*.ttf segui*.ttf symbol.ttf times*.ttf webdings.ttf wingding.ttf ~/.local/share/fonts/
 fc-cache --force
 ```
 
@@ -150,7 +150,7 @@ ln -s "$PWD/zotero.desktop" ~/.local/share/applications/
 [Install TeX Live](https://tug.org/texlive/):
 
 ```sh
-sudo apt install default-jre-headless  # Java needec for arara
+sudo apt install default-jre-headless  # Java needed for arara
 # https://wiki.archlinux.org/title/TeX_Live
 cd ~/Downloads/
 # curl https://mirror.ctan.org/systems/texlive/tlnet/install-tl-unx.tar.gz -O
