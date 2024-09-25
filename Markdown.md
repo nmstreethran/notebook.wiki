@@ -420,14 +420,6 @@ Alternatively, you can use the `math` code block syntax to display a math expres
 
 See the emoji cheat sheet [here](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md).
 
-## Colour models
-
-- The background colour is `#ffffff` for light mode and `#000000` for dark mode.
-- Other nice colours:
-  - HEX: `#0969DA`
-  - RGB: `rgb(9, 105, 218)`
-  - HSL: `hsl(212, 92%, 45%)`
-
 ## Endnotes and footnotes
 
 For endnotes:
@@ -454,12 +446,9 @@ For footnotes:
 
 ```md
 Bla bla <sup id="a1">[1](#f1)</sup> or <sup name="a2">[2](#f2)</sup>
-```
 
-In the footnote:
-
-```md
 <b id="f1">1</b> Footnote content here. [↩](#a1)
+
 <b name="f2">2</b> Footnote content here. [↩](#a2)
 ```
 
